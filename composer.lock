@@ -7620,23 +7620,23 @@
         },
         {
             "name": "symfony/error-handler",
-            "version": "v8.2.3",
+            "version": "v8.1.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/error-handler.git",
-                "reference": "4e5cfd4c43ef004b0438c12abeed9899f3df868b"
+                "reference": "050b1c101391bca532f6299a0081a9ba07bd86c2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/error-handler/zipball/4e5cfd4c43ef004b0438c12abeed9899f3df868b",
-                "reference": "4e5cfd4c43ef004b0438c12abeed9899f3df868b",
+                "url": "https://api.github.com/repos/symfony/error-handler/zipball/050b1c101391bca532f6299a0081a9ba07bd86c2",
+                "reference": "050b1c101391bca532f6299a0081a9ba07bd86c2",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "psr/log": "^1|^2|^3",
                 "symfony/polyfill-php85": "^1.32",
-                "symfony/var-dumper": "^8.1"
+                "symfony/var-dumper": "^7.4|^8.0"
             },
             "conflict": {
                 "symfony/deprecation-contracts": "<2.5"
@@ -7677,7 +7677,7 @@
             "description": "Provides tools to manage errors and ease debugging PHP code",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/error-handler/tree/v8.2.3"
+                "source": "https://github.com/symfony/error-handler/tree/v8.1.16"
             },
             "funding": [
                 {
@@ -7697,7 +7697,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-30T08:27:25+00:00"
+            "time": "2026-12-30T08:27:23+00:00"
         },
         {
             "name": "symfony/event-dispatcher",
@@ -8078,22 +8078,21 @@
         },
         {
             "name": "symfony/http-foundation",
-            "version": "v8.2.3",
+            "version": "v8.1.16",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-foundation.git",
-                "reference": "05abdb74eecea2528f001bcd8fb710f6de8483b5"
+                "reference": "b94119404353452602d78ed87c21f35072f701f8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/05abdb74eecea2528f001bcd8fb710f6de8483b5",
-                "reference": "05abdb74eecea2528f001bcd8fb710f6de8483b5",
+                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/b94119404353452602d78ed87c21f35072f701f8",
+                "reference": "b94119404353452602d78ed87c21f35072f701f8",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "symfony/deprecation-contracts": "^2.5|^3",
-                "symfony/polyfill-deepclone": "^1.43.1",
                 "symfony/polyfill-mbstring": "^1.1"
             },
             "conflict": {
@@ -8136,7 +8135,7 @@
             "description": "Defines an object-oriented layer for the HTTP specification",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/http-foundation/tree/v8.2.3"
+                "source": "https://github.com/symfony/http-foundation/tree/v8.1.16"
             },
             "funding": [
                 {
@@ -8156,7 +8155,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-29T20:30:40+00:00"
+            "time": "2026-12-29T20:30:36+00:00"
         },
         {
             "name": "symfony/http-kernel",
@@ -8520,93 +8519,6 @@
                 }
             ],
             "time": "2026-04-10T16:19:22+00:00"
-        },
-        {
-            "name": "symfony/polyfill-deepclone",
-            "version": "v1.44.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/polyfill-deepclone.git",
-                "reference": "cd7a13b7105f67b3a4c72fc1ba7809053804353a"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-deepclone/zipball/cd7a13b7105f67b3a4c72fc1ba7809053804353a",
-                "reference": "cd7a13b7105f67b3a4c72fc1ba7809053804353a",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.1"
-            },
-            "provide": {
-                "ext-deepclone": "*"
-            },
-            "suggest": {
-                "ext-deepclone": "For best performance"
-            },
-            "type": "library",
-            "extra": {
-                "thanks": {
-                    "url": "https://github.com/symfony/polyfill",
-                    "name": "symfony/polyfill"
-                }
-            },
-            "autoload": {
-                "files": [
-                    "bootstrap.php"
-                ],
-                "psr-4": {
-                    "Symfony\\Polyfill\\DeepClone\\": ""
-                },
-                "classmap": [
-                    "Resources/stubs"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Nicolas Grekas",
-                    "email": "p@tchwork.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Symfony polyfill for the deepclone extension",
-            "homepage": "https://symfony.com",
-            "keywords": [
-                "compatibility",
-                "deepclone",
-                "polyfill",
-                "portable",
-                "shim"
-            ],
-            "support": {
-                "source": "https://github.com/symfony/polyfill-deepclone/tree/v1.44.1"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-12-05T08:29:24+00:00"
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
